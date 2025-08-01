@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ikaw Pa Rin - Romantic Music Player</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Intro Screen -->
+    <div id="intro" class="intro-screen">
+        <!-- Background Effects -->
+        <div class="sparkling-hearts">
+            <div class="sparkle-heart">💖</div>
+            <div class="sparkle-heart">💕</div>
+            <div class="sparkle-heart">💝</div>
+            <div class="sparkle-heart">💗</div>
+            <div class="sparkle-heart">💓</div>
+            <div class="sparkle-heart">💖</div>
+            <div class="sparkle-heart">💕</div>
+            <div class="sparkle-heart">💝</div>
+        </div>
+        <div class="heart-background">
+            <div class="bg-heart">💖</div>
+            <div class="bg-heart">💕</div>
+            <div class="bg-heart">💝</div>
+            <div class="bg-heart">💗</div>
+            <div class="bg-heart">💓</div>
+            <div class="bg-heart">💖</div>
+            <div class="bg-heart">💕</div>
+            <div class="bg-heart">💝</div>
+        </div>
+        <!-- Sparkling Stars -->
+        <div class="sparkling-stars">
+            <div class="star">✨</div>
+            <div class="star">⭐</div>
+            <div class="star">✨</div>
+            <div class="star">⭐</div>
+            <div class="star">✨</div>
+            <div class="star">⭐</div>
+            <div class="star">✨</div>
+            <div class="star">⭐</div>
+        </div>
+        
+        <div class="intro-content">
+            <h1 class="intro-title">Ikaw Pa Rin</h1>
+            <p class="intro-subtitle">A Romantic Music Experience</p>
+            <button id="start-btn" class="start-button">Click to Begin</button>
+        </div>
+    </div>
+
+    <!-- Main Player -->
+    <div id="player" class="player-container hidden">
+        <!-- Background Effects -->
+        <div class="sparkling-hearts">
+            <div class="sparkle-heart">💖</div>
+            <div class="sparkle-heart">💕</div>
+            <div class="sparkle-heart">💝</div>
+            <div class="sparkle-heart">💗</div>
+            <div class="sparkle-heart">💓</div>
+            <div class="sparkle-heart">💖</div>
+            <div class="sparkle-heart">💕</div>
+            <div class="sparkle-heart">💝</div>
+        </div>
+        <div class="heart-background">
+            <div class="bg-heart">💖</div>
+            <div class="bg-heart">💕</div>
+            <div class="bg-heart">💝</div>
+            <div class="bg-heart">💗</div>
+            <div class="bg-heart">💓</div>
+            <div class="bg-heart">💖</div>
+            <div class="bg-heart">💕</div>
+            <div class="bg-heart">💝</div>
+        </div>
+        <!-- Sparkling Stars -->
+        <div class="sparkling-stars">
+            <div class="star">✨</div>
+            <div class="star">⭐</div>
+            <div class="star">✨</div>
+            <div class="star">⭐</div>
+            <div class="star">✨</div>
+            <div class="star">⭐</div>
+            <div class="star">✨</div>
+            <div class="star">⭐</div>
+        </div>
+        
+        <div class="spotify-card">
+            <!-- Album cover -->
+            <img src="images/photo1.jpg" alt="Our Love" class="album-cover">
+            
+            <!-- Song info -->
+            <div class="song-info">
+                <p class="song-title">Ikaw Pa Rin</p>
+                <p class="artist-name">Our Love Story</p>
+            </div>
+            
+            <!-- Progress bar -->
+            <div class="progress-container">
+                <input type="range" id="progress-bar" min="0" max="100" value="0" class="progress-slider">
+                <div class="time-display">
+                    <span id="current-time">0:00</span>
+                    <span id="total-time">3:10</span>
+                </div>
+            </div>
+            
+            <!-- Player controls -->
+            <div class="player-controls">
+                <img src="https://img.icons8.com/ios-filled/20/ffffff/shuffle.png" class="control-icon" style="opacity: 0.7;">
+                <img src="https://img.icons8.com/ios-filled/20/ffffff/rewind.png" class="control-icon" style="opacity: 0.7;">
+                <img src="https://img.icons8.com/ios-filled/40/ffffff/play.png" class="play-button">
+                <img src="https://img.icons8.com/ios-filled/20/ffffff/fast-forward.png" class="control-icon" style="opacity: 0.7;">
+                <img src="https://img.icons8.com/ios-filled/20/ffffff/repeat.png" class="control-icon" style="opacity: 0.7;">
+            </div>
+            
+            <!-- Lyrics display -->
+            <div class="lyrics-container">
+                <div id="lyrics-display" class="lyrics-text">
+                    Click to begin our romantic journey...
+                </div>
+                <div id="lyrics-preview" class="lyrics-preview"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio element -->
+    <audio id="audio-player" src="music/ikaw-pa-rin-mrld-lyrics-128-ytshorts.savetube.me.mp3" preload="metadata"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html> 
